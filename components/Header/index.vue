@@ -3,7 +3,7 @@
         <div class="container mx-auto flex justify-between items-center">
             <div class="flex items-center space-x-2">
                 <i class="fas fa-gamepad text-2xl text-yellow-500"></i>
-                <h1 class="text-xl font-bold">Lingue Analytics</h1>
+                <h1 class="text-xl font-bold">Lingue  Analytics</h1>
             </div>
             <nav>
                 <ul class="flex gap-6">
